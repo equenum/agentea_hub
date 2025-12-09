@@ -1,1 +1,1 @@
-# agentea-hub
+# agentea_hub
